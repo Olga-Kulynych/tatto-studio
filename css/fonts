@@ -1,0 +1,63 @@
+/* ==========================
+   ACUMIN PRO
+========================== */
+
+@font-face {
+  font-family: 'Acumin Pro';
+  src: url('../fonts/acumin-pro/Acumin-RPro.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Acumin Pro';
+  src: url('../fonts/acumin-pro/Acumin-ItPro.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Acumin Pro';
+  src: url('../fonts/acumin-pro/Acumin-BdPro.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Acumin Pro';
+  src: url('../fonts/acumin-pro/Acumin-BdItPro.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* ==========================
+   MIGRA
+========================== */
+
+@font-face {
+  font-family: 'Migra';
+  src: url('../fonts/migra/Migra-Extralight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Migra';
+  src: url('../fonts/migra/Migra-Extrabold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Migra';
+  src: url('../fonts/migra/MigraItalic-ExtralightItalic.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Migra';
+  src: url('../fonts/migra/MigraItalic-ExtraboldItalic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
+}
